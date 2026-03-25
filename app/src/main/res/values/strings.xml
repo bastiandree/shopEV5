@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ShoesTap</string>
+    <string name="precio_formato">Precio: $ %1$s</string>
+</resources>
